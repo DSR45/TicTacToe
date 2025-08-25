@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:gravity="center"
+
+    >
+
+    <GridLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:rowCount="3"
+        android:columnCount="3"
+        >
+
+        <Button android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+
+            android:id="@+id/btn1"
+            android:onClick="Check"
+            android:textColor="#ffff"
+            android:backgroundTint="#2536BD"
+            />
+        <Button
+            android:layout_marginLeft="8dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/btn2"
+            android:onClick="Check"
+            android:textColor="#ffff"
+            android:backgroundTint="#2536BD"
+            />
+        <Button
+            android:layout_marginLeft="8dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/btn3"
+            android:onClick="Check"
+            android:textColor="#ffff"
+            android:backgroundTint="#2536BD"
+            />
+        <Button
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/btn4"
+            android:onClick="Check"
+            android:textColor="#ffff"
+            android:backgroundTint="#2536BD"
+            />
+        <Button
+            android:layout_marginLeft="8dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/btn5"
+            android:onClick="Check"
+            android:textColor="#ffff"
+            android:backgroundTint="#2536BD"
+            />
+        <Button
+            android:layout_marginLeft="8dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/btn6"
+            android:onClick="Check"
+            android:textColor="#ffff"
+            android:backgroundTint="#2536BD"
+            />
+        <Button
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/btn7"
+            android:onClick="Check"
+            android:textColor="#ffff"
+            android:backgroundTint="#2536BD"
+
+            />
+        <Button
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/btn8"
+            android:onClick="Check"
+            android:textColor="#ffff"
+            android:backgroundTint="#2536BD"
+            android:layout_marginLeft="8dp"
+            />
+        <Button
+            android:layout_marginLeft="8dp"
+            android:layout_height="wrap_content"
+            android:layout_width="wrap_content"
+            android:id="@+id/btn9"
+            android:onClick="Check"
+            android:textColor="#ffff"
+            android:backgroundTint="#2536BD"
+            />
+    </GridLayout>
+
+</LinearLayout>
